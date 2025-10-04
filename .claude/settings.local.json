@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.specify/scripts/bash/create-new-feature.sh:*)",
+      "Bash(wails version:*)",
+      "Bash(wails init:*)",
+      "Bash(wails build:*)",
+      "Bash(./build/bin/wailstry.app/Contents/MacOS/wailstry)",
+      "Bash(wails dev)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git checkout:*)",
+      "Bash(git merge:*)",
+      "Bash(gh:*)",
+      "Bash(ls:*)",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)",
+      "Bash(git remote set-url:*)"
+    ],
+    "deny": []
+  }
+}
